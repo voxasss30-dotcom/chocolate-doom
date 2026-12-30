@@ -1,0 +1,8 @@
+[submodule "external/chocolate-doom"]
+	path = external/chocolate-doom
+	url = https://github.com/chocolate-doom/chocolate-doom.git
+	branch = master
+[submodule "external/SDL2"]
+	path = external/SDL2
+	url = https://github.com/libsdl-org/SDL.git
+	branch = SDL2
